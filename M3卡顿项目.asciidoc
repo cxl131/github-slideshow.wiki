@@ -1,0 +1,39 @@
+M3基于1030基础包，上个系统包1210，更新项如下：
+
+1. 更新
+    system\app目录：
+      AutoMAP.apk ---- 高德地图公版软件，移到preloadapp目录下，恢复出厂设置后会安装一次；
+      CanAllInOne.apk ---- NWD相关的应用，移到preloadapp目录下，恢复出厂设置后会安装一次；
+      Carcorder.apk ---- 配置config抽取
+      PassportService.apk ---- 配置config抽取
+      Weather.apk ---- 配置config抽取
+    system\priv-app目录：
+      com.nwd.android.phone.apk ----  移动到system/app目录下，配置config抽取
+      PackageInstaller.apk  ---- 移动到system/app目录下，配置config抽取
+
+2. 删除system下面的app，修改.ignore_apk和Application.xml
+      Browser
+      Calculator
+      CaradService
+      CarkitVoiceAnalyze2.0_VP1.6.2
+      com.nwd.dvr
+      DataCrawler
+      New_NWD_Production_Test_VP3.4.3
+      NWD_Whole_Machine_Test
+      signCarkit_ZD_VolumeView
+      signCarkitAutoInstallService
+      system/txz
+      padfleet
+      wecarspeech
+3. 更新的app
+     Weather
+     SystemUI
+     CarSetting
+     Carcorder
+     SpeechCore
+    SpeechAdapter
+4. system/lib下的更新
+    AutoMap
+    Dragonfly
+    WeCarFlow
+    SpeechCore
